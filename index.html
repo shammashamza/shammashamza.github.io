@@ -19,6 +19,7 @@
     --accent-bg:linear-gradient(92deg,var(--accent-soft),var(--accent));
     --chrome-bg:rgba(8,8,10,.86); --mark-star:#ffd95e;
     --kit:#da291c; --kit-bright:#ff3b30; --kit-deep:#7d0d05; --kit-on:#ffffff; --kit-accent:#f2c230; --kit-accent-soft:#ffd95e;
+    --shorts:#141417; --socks:#141417;
     --hero-bg:
       radial-gradient(560px 300px at 6% -8%,rgba(255,244,214,.32),transparent 62%),
       radial-gradient(560px 300px at 94% -8%,rgba(255,244,214,.3),transparent 62%),
@@ -48,6 +49,7 @@
     --accent:#f2c230; --accent-soft:#ffd95e; --on-accent:#1a1200;
     --chrome-bg:rgba(4,18,12,.88);
     --kit:#007a4d; --kit-bright:#00b36b; --kit-deep:#004d33; --kit-on:#ffffff; --kit-accent:#f2c230; --kit-accent-soft:#ffd95e;
+    --shorts:#ffffff; --socks:#007a4d;
     --hero-bg:
       radial-gradient(560px 300px at 6% -8%,rgba(255,244,214,.3),transparent 62%),
       radial-gradient(560px 300px at 94% -8%,rgba(255,244,214,.28),transparent 62%),
@@ -77,6 +79,7 @@
     --accent:#c9a227; --accent-soft:#e6c65c; --on-accent:#171106;
     --chrome-bg:rgba(7,13,36,.88); --mark-star:#9a7b00;
     --kit:#f1ead6; --kit-bright:#ffffff; --kit-deep:#c9a227; --kit-on:#0a1430; --kit-accent:#c9a227; --kit-accent-soft:#e6c65c;
+    --shorts:#ffffff; --socks:#f7f2e2;
     --hero-bg:
       radial-gradient(560px 300px at 6% -8%,rgba(255,244,214,.34),transparent 62%),
       radial-gradient(560px 300px at 94% -8%,rgba(255,244,214,.32),transparent 62%),
@@ -105,6 +108,7 @@
     --accent-bg:linear-gradient(92deg,#ffe14d,#ffcf00);
     --chrome-bg:rgba(4,11,34,.88); --mark-star:#061a4d;
     --kit:#ffcf00; --kit-bright:#ffe14d; --kit-deep:#d9a400; --kit-on:#061a4d; --kit-accent:#4da3ff; --kit-accent-soft:#9fc6ff;
+    --shorts:#0a2a6b; --socks:#0a2a6b;
     --hero-bg:
       radial-gradient(560px 300px at 6% -8%,rgba(255,244,214,.3),transparent 62%),
       radial-gradient(560px 300px at 94% -8%,rgba(255,244,214,.28),transparent 62%),
@@ -124,6 +128,36 @@
       radial-gradient(640px 420px at -8% 112%,rgba(30,79,163,.6),transparent 62%),
       linear-gradient(150deg,#0a2a6b,#06163d 55%,#040b22);
   }
+  /* Juventus — Turin black & white stripes, gold trim */
+  :root[data-club="juventus"]{
+    --bg:#070708; --bg-2:#0d0d0f; --surface:#141416; --surface-2:#1c1c1f;
+    --ink:#f5f3ee; --muted:#b8b5ae;
+    --primary:#f2f0ea; --primary-bright:#ffffff; --primary-deep:#8f8f96; --on-primary:#0a0a0c;
+    --accent:#c8a24a; --accent-soft:#e3c878; --on-accent:#171106;
+    --chrome-bg:rgba(7,7,8,.9); --mark-star:#e3c878;
+    --kit:#17171a; --kit-bright:#4a4a52; --kit-deep:#000000; --kit-on:#ffffff; --kit-accent:#c8a24a; --kit-accent-soft:#e3c878;
+    --shorts:#101013; --socks:#f2f0ea;
+    --hero-bg:
+      radial-gradient(560px 300px at 6% -8%,rgba(255,244,214,.32),transparent 62%),
+      radial-gradient(560px 300px at 94% -8%,rgba(255,244,214,.3),transparent 62%),
+      radial-gradient(880px 520px at 78% 30%,rgba(200,162,74,.22),transparent 64%),
+      radial-gradient(700px 520px at 8% 78%,rgba(255,255,255,.1),transparent 64%),
+      linear-gradient(180deg,#070708,#101012 58%,#070708);
+    --hero-pattern:
+      repeating-linear-gradient(90deg,rgba(255,255,255,.065) 0 34px,transparent 34px 68px),
+      linear-gradient(104deg,transparent 6%,rgba(255,240,200,.09) 17%,transparent 30%),
+      linear-gradient(-104deg,transparent 6%,rgba(255,240,200,.09) 17%,transparent 30%);
+    --panel-bg:linear-gradient(170deg,#1a1a1e,#0c0c0e);
+    --metrics-bg:rgba(12,12,14,.86);
+    --marquee-bg:
+      repeating-linear-gradient(90deg,rgba(255,255,255,.16) 0 2px,transparent 2px 34px),
+      linear-gradient(92deg,#000000,#232328 50%,#000000);
+    --marquee-ink:#ffffff; --marquee-star:#e3c878;
+    --contact-bg:
+      radial-gradient(620px 360px at 92% -12%,rgba(227,200,120,.3),transparent 62%),
+      radial-gradient(640px 420px at -8% 112%,rgba(255,255,255,.14),transparent 62%),
+      linear-gradient(150deg,#232328,#0c0c0e 55%,#060607);
+  }
   /* Daylight (light theme) — body surfaces lighten, stadium hero stays a night match */
   :root[data-theme="light"]{
     --bg:#f5f5f7; --bg-2:#ececf0; --surface:#ffffff; --surface-2:#f7f7fa;
@@ -141,6 +175,11 @@
     --bg:#faf7ee; --bg-2:#f0ead8; --surface-2:#f7f2e2;
     --primary:#0a1e4a; --primary-bright:#16337a; --primary-deep:#060f2e; --on-primary:#ffffff;
     --accent:#9a7b00; --accent-soft:#e6c65c;
+  }
+  :root[data-club="juventus"][data-theme="light"]{
+    --bg:#f4f4f2; --bg-2:#e9e9e6; --surface-2:#eeeeea;
+    --primary:#141416; --primary-bright:#000000; --primary-deep:#3a3a3f; --on-primary:#ffffff;
+    --accent:#8a6d1f; --accent-soft:#e3c878;
   }
   :root[data-club="nassr"][data-theme="light"]{
     --bg:#f6f8ff; --bg-2:#e8eeff; --surface-2:#eef3ff;
@@ -240,9 +279,23 @@
   .btn-primary:hover{filter:brightness(1.16)}
   .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
   .btn-ghost:hover{border-color:var(--accent);color:var(--accent-soft)}
-  .btn-gold{background:var(--accent-bg);color:var(--on-accent);box-shadow:0 14px 34px color-mix(in srgb,var(--accent) 30%,transparent)}
-  .btn-gold:hover{filter:brightness(1.08)}
   .btn-small{min-height:44px;padding:9px 20px;font-size:16px}
+  /* SIUUU celebration popper button */
+  .btn-siuuu{
+    background:linear-gradient(92deg,var(--accent-soft),var(--accent));
+    color:var(--on-accent);border-color:rgba(255,255,255,.35);
+    box-shadow:0 14px 34px color-mix(in srgb,var(--accent) 45%,transparent);
+    font-size:21px;letter-spacing:.14em;
+  }
+  .btn-siuuu:hover{filter:brightness(1.1)}
+  .btn-siuuu svg{width:21px;height:21px;vertical-align:-4px;margin-right:9px}
+  .btn-siuuu.pop{animation:siuuuPop .45s cubic-bezier(.17,1.6,.36,1)}
+  @keyframes siuuuPop{
+    0%{transform:skewX(-10deg) scale(1)}
+    35%{transform:skewX(-10deg) scale(1.16) rotate(-1.5deg)}
+    65%{transform:skewX(-10deg) scale(.96)}
+    100%{transform:skewX(-10deg) scale(1)}
+  }
 
   /* ---------- Hero — stadium night ---------- */
   .hero{
@@ -607,17 +660,17 @@
 
   /* ---------- Kit switcher (club templates) ---------- */
   .kit-bar{background:var(--bg-2);border-bottom:1px solid var(--line-soft)}
-  .kit-inner{display:flex;align-items:center;gap:22px;padding:16px 0}
-  .kit-label{flex:none;max-width:190px}
+  .kit-inner{display:flex;align-items:center;gap:16px;padding:16px 0}
+  .kit-label{flex:none;max-width:148px}
   .kit-label strong{
     display:block;font-family:"Barlow Condensed",sans-serif;font-size:21px;font-weight:800;
     letter-spacing:.1em;text-transform:uppercase;line-height:1.1;
   }
   .kit-label span{display:block;color:var(--muted);font-size:13.5px;line-height:1.4;margin-top:3px}
-  .kit-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;flex:1;min-width:0}
+  .kit-options{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;flex:1;min-width:0}
   .kit{
-    position:relative;display:flex;align-items:center;gap:13px;text-align:left;min-height:74px;min-width:0;
-    padding:12px 32px 12px 14px;border:1px solid var(--line);border-radius:14px;
+    position:relative;display:flex;align-items:center;gap:8px;text-align:left;min-height:74px;min-width:0;
+    padding:12px 22px 12px 10px;border:1px solid var(--line);border-radius:14px;
     background:var(--surface);color:var(--ink);
     transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease,background .2s ease;
   }
@@ -633,7 +686,7 @@
     background:var(--primary);color:var(--on-primary);
   }
   .kit-shirt{
-    width:38px;height:43px;flex:none;display:grid;place-items:center;padding-top:5px;
+    width:30px;height:35px;flex:none;display:grid;place-items:center;padding-top:5px;
     font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:21px;line-height:1;
     clip-path:polygon(30% 0,70% 0,100% 17%,87% 35%,87% 100%,13% 100%,13% 35%,0 17%);
     filter:drop-shadow(0 5px 10px rgba(0,0,0,.35));
@@ -642,24 +695,36 @@
   .kit-shirt.united{background:linear-gradient(160deg,#ff3b30,#da291c 55%,#7d0d05);color:#fff}
   .kit-shirt.madrid{background:linear-gradient(180deg,#ffffff 78%,#c9a227 78%);color:#0a1430}
   .kit-shirt.nassr{background:linear-gradient(112deg,#ffcf00 60%,#0a2a6b 60%);color:#061a4d;text-shadow:0 0 7px #ffcf00}
+  .kit-shirt.juventus{background:repeating-linear-gradient(90deg,#101013 0 7px,#ffffff 7px 14px);color:#c8a24a;text-shadow:0 1px 0 #000,0 -1px 0 #000,1px 0 0 #000,-1px 0 0 #000}
   .kit-text{min-width:0}
   .kit-text strong{
-    display:block;font-family:"Barlow Condensed",sans-serif;font-size:17.5px;font-weight:800;
-    letter-spacing:.03em;text-transform:uppercase;line-height:1.12;
+    display:block;font-family:"Barlow Condensed",sans-serif;font-size:15px;font-weight:800;
+    letter-spacing:0;overflow-wrap:normal;word-break:normal;hyphens:none;text-transform:uppercase;line-height:1.12;
   }
-  .kit-text small{display:block;color:var(--muted);font-size:13px;line-height:1.35;margin-top:2px}
-  @media (max-width:980px){
+  .kit-text small{display:block;color:var(--muted);font-size:12.5px;line-height:1.35;margin-top:2px}
+  @media (max-width:1080px){
     .kit-inner{flex-direction:column;align-items:stretch;gap:12px}
     .kit-label{max-width:none;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
     .kit-label span{margin-top:0}
-    .kit-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:760px){
+    .kit-options{grid-template-columns:repeat(6,minmax(0,1fr))}
+    .kit{grid-column:span 2}
+    .kit:nth-child(4),.kit:nth-child(5){grid-column:span 3}
   }
   @media (max-width:480px){
-    .kit{flex-direction:column;align-items:flex-start;gap:8px;padding:12px 30px 12px 14px;min-height:66px}
-    .kit-shirt{width:34px;height:39px;font-size:17px}
-    .kit-text strong{font-size:16px}
-    .kit-text small{font-size:12px}
+    .kit{grid-column:span 3;gap:7px;padding:11px 20px 11px 9px;min-height:64px}
+    .kit:nth-child(5){grid-column:span 6}
+    .kit-shirt{width:28px;height:33px;font-size:15px}
+    .kit-text strong{font-size:14px}
+    .kit-text small{font-size:11.5px}
   }
+  :root[data-club="juventus"] header{border-bottom-color:var(--accent)}
+  :root[data-club="juventus"] .hero{border-bottom-color:var(--accent)}
+  :root[data-club="juventus"] .panel{border-top-color:#f2f0ea}
+  :root[data-club="juventus"] .status{box-shadow:0 0 0 2px var(--accent),0 12px 30px rgba(0,0,0,.55)}
+  :root[data-club="juventus"] .btn-primary{border-color:var(--accent)}
+  :root[data-club="juventus"] h1 .last{background:linear-gradient(92deg,#ffffff,#d8d5cc 38%,var(--accent) 72%,var(--accent-soft));-webkit-background-clip:text;background-clip:text}
   /* smooth re-skin when the kit changes */
   @media (prefers-reduced-motion: no-preference){
     body,header,.hero,.kit-bar,.marquee,.contact,footer,.panel,.metrics{
@@ -670,22 +735,25 @@
     }
   }
 
-  /* SIUUU celebration */
+  /* Confetti canvas (kit-switch burst + SIUUU popper) */
   #confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:95}
-  .siuuu{
-    position:fixed;inset:0;z-index:96;display:grid;place-items:center;pointer-events:none;
-    font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;
-    font-size:clamp(72px,18vw,220px);letter-spacing:.02em;color:#fff;
-    text-shadow:0 10px 60px color-mix(in srgb,var(--primary) 80%,transparent),0 0 120px color-mix(in srgb,var(--accent) 50%,transparent);
-    opacity:0;
+  /* Big SIUUU shout that pops with the confetti */
+  #siuuuShout{
+    position:fixed;left:50%;top:42%;z-index:96;pointer-events:none;white-space:nowrap;
+    font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:1;letter-spacing:.02em;
+    font-size:clamp(72px,15vw,168px);opacity:0;color:transparent;
+    background:linear-gradient(92deg,var(--kit-bright),var(--kit) 45%,var(--kit-accent-soft));
+    -webkit-background-clip:text;background-clip:text;
+    filter:drop-shadow(0 5px 0 rgba(0,0,0,.4)) drop-shadow(0 14px 34px color-mix(in srgb,var(--kit) 55%,transparent));
+    transform:translate(-50%,-50%) scale(.4) rotate(-6deg);
   }
-  .siuuu.go{animation:siuuu-pop 1.7s cubic-bezier(.22,.8,.24,1) forwards}
-  @keyframes siuuu-pop{
-    0%{opacity:0;transform:scale(.4) rotate(-6deg)}
-    18%{opacity:1;transform:scale(1.08) rotate(2deg)}
-    30%{transform:scale(1) rotate(0)}
-    78%{opacity:1}
-    100%{opacity:0;transform:scale(1.04) translateY(-26px)}
+  #siuuuShout.show{animation:siuuuShout 1.2s cubic-bezier(.17,1.35,.36,1) forwards}
+  @keyframes siuuuShout{
+    0%{opacity:0;transform:translate(-50%,-50%) scale(.4) rotate(-6deg)}
+    18%{opacity:1;transform:translate(-50%,-50%) scale(1.14) rotate(2deg)}
+    32%{opacity:1;transform:translate(-50%,-52%) scale(1) rotate(0deg)}
+    74%{opacity:1;transform:translate(-50%,-60%) scale(1.03) rotate(0deg)}
+    100%{opacity:0;transform:translate(-50%,-82%) scale(1.06) rotate(0deg)}
   }
 </style>
 </head>
@@ -717,7 +785,7 @@
   <div class="wrap kit-inner">
     <div class="kit-label">
       <strong>Choose your kit</strong>
-      <span>Four clubs, one No. 7 — switch the template.</span>
+      <span>Five clubs, one No. 7 — switch the template.</span>
     </div>
     <div class="kit-options" role="group" aria-label="Choose club template">
       <button class="kit" type="button" data-club-btn="sporting" aria-pressed="false">
@@ -731,6 +799,10 @@
       <button class="kit" type="button" data-club-btn="madrid" aria-pressed="false">
         <span class="kit-shirt madrid" aria-hidden="true">7</span>
         <span class="kit-text"><strong>Real Madrid</strong><small>Madrid · 2009–18 · white &amp; gold</small></span>
+      </button>
+      <button class="kit" type="button" data-club-btn="juventus" aria-pressed="false">
+        <span class="kit-shirt juventus" aria-hidden="true">7</span>
+        <span class="kit-text"><strong>Juventus</strong><small>Turin · 2018–21 · black &amp; white stripes</small></span>
       </button>
       <button class="kit" type="button" data-club-btn="nassr" aria-pressed="false">
         <span class="kit-shirt nassr" aria-hidden="true">7</span>
@@ -755,7 +827,7 @@
         <div class="hero-actions">
           <a class="btn btn-primary" href="mailto:shammashamzaqa@gmail.com"><span>Email me</span></a>
           <a class="btn btn-ghost" href="#experience"><span>See the clubs</span></a>
-          <button class="btn btn-gold" id="siuuuBtn" type="button" aria-label="Do the SIUUU celebration"><span>Siuuu!</span></button>
+          <button class="btn btn-siuuu" id="siuuuBtn" type="button" aria-label="SIUUU celebration popper"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3.5 20.5 10.5 9.5l4.5 4.5z" fill="currentColor" stroke="none"/><path d="M13 3.5v3M18.5 5.5l-2.2 2.2M20.5 11h-3"/><circle cx="18" cy="15.5" r=".6" fill="currentColor"/><circle cx="8" cy="4.5" r=".6" fill="currentColor"/></svg>SIUUU!</span></button>
         </div>
         <a class="scroll-cue" href="#story">Kick off <span aria-hidden="true">&#8595;</span></a>
       </div>
@@ -1075,7 +1147,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <canvas id="confetti" aria-hidden="true"></canvas>
-<div class="siuuu" id="siuuu" aria-hidden="true">Siuuu!</div>
+<div id="siuuuShout" aria-hidden="true">SIUUU!</div>
 
 <script>
 (function(){
@@ -1120,6 +1192,15 @@
       dust: ["#e6c65c", "#ffffff", "#c9a227", "#cdd8ff"],
       kit: "#f7f2e2", kitText: "#0a1430", kitRing: "#c9a227", starRing: "#c9a227",
       opponent: "#26409a", oppRing: "rgba(255,255,255,0.7)", accentRgb: "230,198,92"
+    },
+    juventus: {
+      label: "Juventus — black & white stripes",
+      status: "Matchday · Juventus · Doha, Qatar",
+      disclaimer: "Fan-inspired black & white stripes theme — not affiliated with Juventus or Cristiano Ronaldo.",
+      confetti: ["#ffffff", "#c8a24a", "#e3c878", "#8f8f96", "#f2f0ea"],
+      dust: ["#ffffff", "#e3c878", "#c8a24a", "#d8d5cc"],
+      kit: "#141416", kitText: "#e3c878", kitRing: "rgba(255,255,255,0.9)", starRing: "#c8a24a",
+      opponent: "#f2f0ea", oppRing: "rgba(20,20,23,0.6)", accentRgb: "227,200,120"
     },
     nassr: {
       label: "Al Nassr — yellow & blue",
@@ -1292,7 +1373,7 @@
     showToast("Contact card downloaded.");
   });
 
-  /* ---------- SIUUU celebration ---------- */
+  /* ---------- Confetti (kit-switch burst) ---------- */
   var confetti = $("#confetti"), cctx = confetti.getContext("2d");
   var pieces = [], confettiRaf = null;
   function sizeConfetti(){
@@ -1310,38 +1391,51 @@
       cctx.rotate(p.rot);
       cctx.fillStyle = p.c;
       cctx.globalAlpha = Math.max(0, Math.min(1, (confetti.height - p.y) / 220));
-      cctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      if (p.round) { cctx.beginPath(); cctx.arc(0, 0, p.w / 2, 0, Math.PI * 2); cctx.fill(); }
+      else cctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
       cctx.restore();
     });
     cctx.globalAlpha = 1;
     if (pieces.length) confettiRaf = requestAnimationFrame(confettiStep);
     else { confettiRaf = null; cctx.clearRect(0, 0, confetti.width, confetti.height); }
   }
-  $("#siuuuBtn").addEventListener("click", function(){
-    if (reduced) { showToast("SIUUUU!"); return; }
-    var banner = $("#siuuu");
-    banner.classList.remove("go");
-    void banner.offsetWidth;
-    banner.classList.add("go");
-    burstConfetti(170);
-  });
-  function burstConfetti(count){
+  function burstConfetti(count, yFactor, origin){
     var colors = CLUBS[currentClub].confetti;
     for (var i = 0; i < count; i++) {
       pieces.push({
-        x: confetti.width / 2 + (Math.random() - 0.5) * confetti.width * 0.5,
-        y: confetti.height * 0.72,
-        vx: (Math.random() - 0.5) * 13,
-        vy: -(7 + Math.random() * 10),
+        x: origin ? origin.x + (Math.random() - 0.5) * 28
+                  : confetti.width / 2 + (Math.random() - 0.5) * confetti.width * 0.5,
+        y: origin ? origin.y : confetti.height * (yFactor || 0.72),
+        vx: (Math.random() - 0.5) * (origin ? 17 : 13),
+        vy: -(7 + Math.random() * (origin ? 12 : 10)),
         w: 6 + Math.random() * 7,
         h: 9 + Math.random() * 9,
         rot: Math.random() * Math.PI,
         vr: (Math.random() - 0.5) * 0.32,
+        round: Math.random() < 0.3,
         c: colors[i % colors.length]
       });
     }
     if (confettiRaf === null) confettiRaf = requestAnimationFrame(confettiStep);
   }
+
+  /* ---------- SIUUU celebration button popper ---------- */
+  var siuuuBtn = $("#siuuuBtn"), siuuuShout = $("#siuuuShout");
+  siuuuBtn.addEventListener("click", function(){
+    if (reduced) { showToast("SIUUU!"); return; }
+    var r = siuuuBtn.getBoundingClientRect();
+    burstConfetti(90, null, {x: r.left + r.width / 2, y: r.top});
+    setTimeout(function(){
+      burstConfetti(50, null, {x: confetti.width * 0.2, y: confetti.height * 0.84});
+      burstConfetti(50, null, {x: confetti.width * 0.8, y: confetti.height * 0.84});
+    }, 160);
+    siuuuBtn.classList.remove("pop");
+    void siuuuBtn.offsetWidth;
+    siuuuBtn.classList.add("pop");
+    siuuuShout.classList.remove("show");
+    void siuuuShout.offsetWidth;
+    siuuuShout.classList.add("show");
+  });
 
   /* ---------- Stadium dust ---------- */
   var dustCanvas = $("#dust"), dctx = dustCanvas.getContext("2d");
